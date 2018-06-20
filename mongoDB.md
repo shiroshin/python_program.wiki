@@ -23,23 +23,23 @@ MongoDBの薄い本
 mognodへのアクセスを確立するための関数  
 プログラムを実行するcmdとは別のcmdでmogodを実行しておくこと
 ### データベース作成
-##### Making a Connection with MongoClient
+#### Making a Connection with MongoClient
 client = pymongo.MongoClient('localhost','27017')  
 もしくは，  
 clinet = pymongo.mongoClient('mongodb://localhost:27017/')  
 mongodbへのアクセスが確立される  
 
-##### Getting a Database  
+#### Getting a Database  
 db = client.databese_name  
 もしくは，  
 db = client['databese_name']  
 databese_nameという名前のデータベースが作られる
-##### Getting a collection
+#### Getting a collection
 co = db.collection_name  
 もしくは，  
 db = client['collection_name']  
 collection_nameという名前のコレクションが作成される
-## Inserting a Document 
+## Inserting a Document
 db.collection.insert({name:'aoi', gender:'f' })
 ## find
 すべ
